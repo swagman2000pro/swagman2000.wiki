@@ -1,0 +1,3 @@
+Ramesh Chander Bidhan 
+
+Ramesh Chander Bidhan is a I.A.S and he has been a ADC of Rohtak and a DC of Jhhajar and he is currently a DC of Sirsa. Ramesh Chander Bidhan was born on the Christmas day of the year 1967 and his father is Preamchand Bidhan and later on he married to Manita Ahlawat and they the 3 kids Hiral Bidhan who took medical and she is currently doing her class 12 exams and she got 97 percent in class 10 and his second child is called Utkarsh Chander Bidhan and he is currently in class 4 in a school called kings college India and he is a state topper in UCO Unified council Olympiad and he and his football team came second in the KCI football match and there is finally anmay who is soon gonna be the next super star.
